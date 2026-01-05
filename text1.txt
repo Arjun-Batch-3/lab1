@@ -3,3 +3,6 @@ I am from b1
 This is my first commit
 I am from b2
 modify for second time from b1 branch
+
+modify the text for second time
+
